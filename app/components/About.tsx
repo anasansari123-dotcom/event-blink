@@ -57,6 +57,81 @@ export default function About() {
             </div>
           </motion.div>
         </div>
+
+        {/* Meet Our Founder */}
+        <motion.div
+          initial={{ opacity: 0, y: 24 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className="mt-20 sm:mt-24 lg:mt-28"
+        >
+          <div className="text-center mb-12 sm:mb-14">
+            <p className="text-[#D4AF37] text-sm font-semibold uppercase tracking-[0.2em]">
+              The Vision Behind Event Blink
+            </p>
+            <h2 className="font-display text-2xl font-bold text-white sm:text-3xl md:text-4xl mt-2">
+              Meet Our <span className="gold-gradient-text">Founder</span>
+            </h2>
+            <div className="mx-auto mt-4 w-16 h-0.5 gold-gradient rounded-full" />
+          </div>
+
+          <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16 max-w-5xl mx-auto">
+            <motion.div
+              initial={{ opacity: 0, x: -20 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5 }}
+              className="relative order-2 lg:order-1"
+            >
+              <div className="relative aspect-[3/4] max-h-[520px] overflow-hidden rounded-2xl border border-[#D4AF37]/30 bg-[#0B1C3D] shadow-2xl">
+                <Image
+                  src="/founder.jpeg"
+                  alt="Founder of Event Blink"
+                  fill
+                  className="object-cover object-top"
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                  unoptimized
+                />
+                <div
+                  className="absolute inset-0 bg-gradient-to-t from-[#0a1628] via-transparent to-transparent pointer-events-none rounded-2xl"
+                  aria-hidden
+                />
+              </div>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, x: 20 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5, delay: 0.1 }}
+              className="order-1 lg:order-2 space-y-6"
+            >
+              <div>
+                <h3 className="font-display text-2xl sm:text-3xl font-bold text-white">
+                  Founder Name
+                </h3>
+                <p className="mt-1 text-[#D4AF37] font-medium text-sm sm:text-base">
+                  Founder &amp; Creative Director
+                </p>
+              </div>
+              <blockquote className="text-lg sm:text-xl text-gray-300 leading-relaxed italic border-l-4 border-[#D4AF37] pl-6 py-2">
+                &ldquo;Every celebration deserves to be extraordinary. We don&apos;t just plan events—we create lasting memories that reflect your vision and exceed your expectations.&rdquo;
+              </blockquote>
+              <p className="text-gray-400 leading-relaxed">
+                With a deep passion for elegance and attention to detail, our founder leads the team in delivering seamless, premium experiences—from intimate gatherings to grand celebrations.
+              </p>
+              <div className="flex flex-wrap gap-3 pt-2">
+                <span className="rounded-full bg-[#D4AF37]/15 px-4 py-2 text-sm font-medium text-[#D4AF37] border border-[#D4AF37]/30">
+                  Vision &amp; Strategy
+                </span>
+                <span className="rounded-full bg-[#D4AF37]/15 px-4 py-2 text-sm font-medium text-[#D4AF37] border border-[#D4AF37]/30">
+                  Client Relations
+                </span>
+              </div>
+            </motion.div>
+          </div>
+        </motion.div>
       </div>
     </section>
   );
